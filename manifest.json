@@ -1,18 +1,30 @@
 {
     "schema_version":  1,
-    "updated_at":  "2026-12-11T15:30:42Z",
+    "updated_at":  "2026-12-11T15:45:31Z",
     "apps":  {
                  "quanlychitieu":  {
                                        "app_name":  "Quản Lý Thu Chi",
-                                       "latest_version":  "2.0.2",
-                                       "build_number":  4,
+                                       "latest_version":  "2.0.3",
+                                       "build_number":  5,
                                        "min_build_number":  1,
                                        "changelog":  "- Kích hoạt tính năng tự động cập nhật APK",
-                                       "published_at":  "2026-12-11T15:30:42Z",
+                                       "published_at":  "2026-12-11T15:45:31Z",
                                        "android":  {
-                                                       "url":  "https://github.com/dungdt95/ai_project_releases/releases/download/quanlychitieu-v2.0.2-b4/quanlychitieu-2.0.2-b4.apk",
-                                                       "sha256":  "ff6aa90e49f15206cd7abefb5441094a388c5da055e5d916b9afaf7659a46f30",
-                                                       "size_bytes":  68433663
+                                                       "url":  "https://github.com/dungdt95/ai_project_releases/releases/download/quanlychitieu-v2.0.3-b5/QuanLyThuChi_2.0.3_arm64-v8a.apk",
+                                                       "sha256":  "634c143d1b837113a42cabaf8262e5bd69c44d081c95280a6f5762ad28a6bf79",
+                                                       "size_bytes":  27292305,
+                                                       "abis":  {
+                                                                    "arm64-v8a":  {
+                                                                                      "url":  "https://github.com/dungdt95/ai_project_releases/releases/download/quanlychitieu-v2.0.3-b5/QuanLyThuChi_2.0.3_arm64-v8a.apk",
+                                                                                      "sha256":  "634c143d1b837113a42cabaf8262e5bd69c44d081c95280a6f5762ad28a6bf79",
+                                                                                      "size_bytes":  27292305
+                                                                                  },
+                                                                    "armeabi-v7a":  {
+                                                                                        "url":  "https://github.com/dungdt95/ai_project_releases/releases/download/quanlychitieu-v2.0.3-b5/QuanLyThuChi_2.0.3_armeabi-v7a.apk",
+                                                                                        "sha256":  "880082e6458d2f7d55fe8579b9543e7f7772a33b4c1fb5b54cb4d237a0d3054b",
+                                                                                        "size_bytes":  25022957
+                                                                                    }
+                                                                }
                                                    }
                                    }
              }
