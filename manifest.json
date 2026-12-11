@@ -1,5 +1,19 @@
 {
-  "schema_version": 1,
-  "updated_at": "2026-12-11T14:20:00Z",
-  "apps": {}
+    "schema_version":  1,
+    "updated_at":  "2026-12-11T15:30:42Z",
+    "apps":  {
+                 "quanlychitieu":  {
+                                       "app_name":  "Quản Lý Thu Chi",
+                                       "latest_version":  "2.0.2",
+                                       "build_number":  4,
+                                       "min_build_number":  1,
+                                       "changelog":  "- Kích hoạt tính năng tự động cập nhật APK",
+                                       "published_at":  "2026-12-11T15:30:42Z",
+                                       "android":  {
+                                                       "url":  "https://github.com/dungdt95/ai_project_releases/releases/download/quanlychitieu-v2.0.2-b4/quanlychitieu-2.0.2-b4.apk",
+                                                       "sha256":  "ff6aa90e49f15206cd7abefb5441094a388c5da055e5d916b9afaf7659a46f30",
+                                                       "size_bytes":  68433663
+                                                   }
+                                   }
+             }
 }
