@@ -1,6 +1,6 @@
 {
     "schema_version":  1,
-    "updated_at":  "2026-12-11T15:45:31Z",
+    "updated_at":  "2026-12-13T20:01:25Z",
     "apps":  {
                  "quanlychitieu":  {
                                        "app_name":  "Quản Lý Thu Chi",
@@ -26,6 +26,31 @@
                                                                                     }
                                                                 }
                                                    }
-                                   }
+                                   },
+                 "doctruyen":  {
+                                   "app_name":  "Đọc Truyện",
+                                   "latest_version":  "1.1.0",
+                                   "build_number":  2,
+                                   "min_build_number":  1,
+                                   "changelog":  "- Them tinh nang tu dong cuon o che do cuon doc, cho phep tang/giam toc do va giu sang man hinh khi dang cuon",
+                                   "published_at":  "2026-12-13T20:01:25Z",
+                                   "android":  {
+                                                   "url":  "https://github.com/dungdt95/ai_project_releases/releases/download/doctruyen-v1.1.0-b2/DocTruyen_1.1.0_arm64-v8a.apk",
+                                                   "sha256":  "2198c171a1211d45e8aff3af0dd7011040ee35b45f252b79c6de61c6e693ba95",
+                                                   "size_bytes":  21852047,
+                                                   "abis":  {
+                                                                "arm64-v8a":  {
+                                                                                  "url":  "https://github.com/dungdt95/ai_project_releases/releases/download/doctruyen-v1.1.0-b2/DocTruyen_1.1.0_arm64-v8a.apk",
+                                                                                  "sha256":  "2198c171a1211d45e8aff3af0dd7011040ee35b45f252b79c6de61c6e693ba95",
+                                                                                  "size_bytes":  21852047
+                                                                              },
+                                                                "armeabi-v7a":  {
+                                                                                    "url":  "https://github.com/dungdt95/ai_project_releases/releases/download/doctruyen-v1.1.0-b2/DocTruyen_1.1.0_armeabi-v7a.apk",
+                                                                                    "sha256":  "dcd198d0f9ce62db4be0e363d1683535145a9d698ae29f0e243594723d156c1d",
+                                                                                    "size_bytes":  19762923
+                                                                                }
+                                                            }
+                                               }
+                               }
              }
 }
