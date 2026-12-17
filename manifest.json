@@ -1,6 +1,6 @@
 {
     "schema_version":  1,
-    "updated_at":  "2026-12-16T17:55:50Z",
+    "updated_at":  "2026-12-17T12:29:08Z",
     "apps":  {
                  "doctruyen":  {
                                    "app_name":  "Đọc Truyện",
@@ -29,25 +29,25 @@
                                },
                  "quanlychitieu":  {
                                        "app_name":  "Quản Lý Thu Chi",
-                                       "latest_version":  "2.1.0",
-                                       "build_number":  6,
+                                       "latest_version":  "2.1.1",
+                                       "build_number":  7,
                                        "min_build_number":  1,
-                                       "changelog":  "- Tu dong goi y giao dich chi tieu tu thong bao ngan hang va tich hop tu dong cap nhat",
-                                       "published_at":  "2026-12-16T17:55:50Z",
+                                       "changelog":  "Loc chi thong bao giao dich tru tien tu ngan hang va hien thi so tien ngay tren thong bao",
+                                       "published_at":  "2026-12-17T12:29:08Z",
                                        "android":  {
-                                                       "url":  "https://github.com/dungdt95/ai_project_releases/releases/download/quanlychitieu-v2.1.0-b6/QuanLyThuChi_2.1.0_arm64-v8a.apk",
-                                                       "sha256":  "584ea1a32972609674836a66f29a07c6d5d1071fa6364c7b5a95cbda7ecf360f",
-                                                       "size_bytes":  27489769,
+                                                       "url":  "https://github.com/dungdt95/ai_project_releases/releases/download/quanlychitieu-v2.1.1-b7/QuanLyThuChi_2.1.1_arm64-v8a.apk",
+                                                       "sha256":  "817d0de6e45a58c8f318d3e387d765c79e57e703ae61e5fec952b4e92bf4085f",
+                                                       "size_bytes":  27506149,
                                                        "abis":  {
                                                                     "arm64-v8a":  {
-                                                                                      "url":  "https://github.com/dungdt95/ai_project_releases/releases/download/quanlychitieu-v2.1.0-b6/QuanLyThuChi_2.1.0_arm64-v8a.apk",
-                                                                                      "sha256":  "584ea1a32972609674836a66f29a07c6d5d1071fa6364c7b5a95cbda7ecf360f",
-                                                                                      "size_bytes":  27489769
+                                                                                      "url":  "https://github.com/dungdt95/ai_project_releases/releases/download/quanlychitieu-v2.1.1-b7/QuanLyThuChi_2.1.1_arm64-v8a.apk",
+                                                                                      "sha256":  "817d0de6e45a58c8f318d3e387d765c79e57e703ae61e5fec952b4e92bf4085f",
+                                                                                      "size_bytes":  27506149
                                                                                   },
                                                                     "armeabi-v7a":  {
-                                                                                        "url":  "https://github.com/dungdt95/ai_project_releases/releases/download/quanlychitieu-v2.1.0-b6/QuanLyThuChi_2.1.0_armeabi-v7a.apk",
-                                                                                        "sha256":  "f8f62fe8509668da077ae14458f31f95964d4584869bedf111832bc7c58b82c4",
-                                                                                        "size_bytes":  25220421
+                                                                                        "url":  "https://github.com/dungdt95/ai_project_releases/releases/download/quanlychitieu-v2.1.1-b7/QuanLyThuChi_2.1.1_armeabi-v7a.apk",
+                                                                                        "sha256":  "9ccdd9a15bb2494f330f9daffc325930e1d0b2f06abf07160eec39f8eaef6d49",
+                                                                                        "size_bytes":  25236801
                                                                                     }
                                                                 }
                                                    }
