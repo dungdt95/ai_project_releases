@@ -1,6 +1,6 @@
 {
     "schema_version":  1,
-    "updated_at":  "2026-12-17T12:29:08Z",
+    "updated_at":  "2026-12-18T20:28:00Z",
     "apps":  {
                  "doctruyen":  {
                                    "app_name":  "Đọc Truyện",
@@ -29,25 +29,25 @@
                                },
                  "quanlychitieu":  {
                                        "app_name":  "Quản Lý Thu Chi",
-                                       "latest_version":  "2.1.1",
-                                       "build_number":  7,
+                                       "latest_version":  "2.1.2",
+                                       "build_number":  8,
                                        "min_build_number":  1,
-                                       "changelog":  "Loc chi thong bao giao dich tru tien tu ngan hang va hien thi so tien ngay tren thong bao",
-                                       "published_at":  "2026-12-17T12:29:08Z",
+                                       "changelog":  "Ho tro nhan dien thong bao tru tien Techcombank Mobile dang - VND 150,000",
+                                       "published_at":  "2026-12-18T20:28:00Z",
                                        "android":  {
-                                                       "url":  "https://github.com/dungdt95/ai_project_releases/releases/download/quanlychitieu-v2.1.1-b7/QuanLyThuChi_2.1.1_arm64-v8a.apk",
-                                                       "sha256":  "817d0de6e45a58c8f318d3e387d765c79e57e703ae61e5fec952b4e92bf4085f",
-                                                       "size_bytes":  27506149,
+                                                       "url":  "https://github.com/dungdt95/ai_project_releases/releases/download/quanlychitieu-v2.1.2-b8/QuanLyThuChi_2.1.2_arm64-v8a.apk",
+                                                       "sha256":  "c21fce015d2cfcda4e613716358b1190d3d7e963a2d6bc8248df13f9046a5174",
+                                                       "size_bytes":  27506153,
                                                        "abis":  {
                                                                     "arm64-v8a":  {
-                                                                                      "url":  "https://github.com/dungdt95/ai_project_releases/releases/download/quanlychitieu-v2.1.1-b7/QuanLyThuChi_2.1.1_arm64-v8a.apk",
-                                                                                      "sha256":  "817d0de6e45a58c8f318d3e387d765c79e57e703ae61e5fec952b4e92bf4085f",
-                                                                                      "size_bytes":  27506149
+                                                                                      "url":  "https://github.com/dungdt95/ai_project_releases/releases/download/quanlychitieu-v2.1.2-b8/QuanLyThuChi_2.1.2_arm64-v8a.apk",
+                                                                                      "sha256":  "c21fce015d2cfcda4e613716358b1190d3d7e963a2d6bc8248df13f9046a5174",
+                                                                                      "size_bytes":  27506153
                                                                                   },
                                                                     "armeabi-v7a":  {
-                                                                                        "url":  "https://github.com/dungdt95/ai_project_releases/releases/download/quanlychitieu-v2.1.1-b7/QuanLyThuChi_2.1.1_armeabi-v7a.apk",
-                                                                                        "sha256":  "9ccdd9a15bb2494f330f9daffc325930e1d0b2f06abf07160eec39f8eaef6d49",
-                                                                                        "size_bytes":  25236801
+                                                                                        "url":  "https://github.com/dungdt95/ai_project_releases/releases/download/quanlychitieu-v2.1.2-b8/QuanLyThuChi_2.1.2_armeabi-v7a.apk",
+                                                                                        "sha256":  "5c4a8611072fcc54570047815740bd8edbae83051b0b02312c0cc321854e719d",
+                                                                                        "size_bytes":  25236805
                                                                                     }
                                                                 }
                                                    }
