@@ -1,7 +1,7 @@
 {
   "version": 1,
   "account": "zDiệpMẫn",
-  "updatedAt": "2026-12-28T02:40:44+07:00",
+  "updatedAt": "2026-12-28T02:41:14+07:00",
   "generals": [
     {
       "name": "Từ Thịnh",
@@ -1754,7 +1754,6 @@
       "name": "Meta #1: Tào-Viên-Mã Siêu (Vảy Cá · KenTien)",
       "category": "PVP",
       "formation": "Vảy Cá",
-      "troopsPerUnit": 10000,
       "units": [
         {
           "generalName": "Tào Tháo",
@@ -1764,6 +1763,8 @@
             "Dồn Sức Chờ",
             "Thanh Nang Cấp Cứu"
           ],
+          "gear": "",
+          "horse": "",
           "thaoLuoc": []
         },
         {
@@ -1774,6 +1775,8 @@
             "Đúc Giáp Hạ Khiên",
             "Văn Trị Võ Công"
           ],
+          "gear": "",
+          "horse": "",
           "thaoLuoc": []
         },
         {
@@ -1784,6 +1787,8 @@
             "Bát Chiến",
             "Thiết Kỵ Càn Quét"
           ],
+          "gear": "",
+          "horse": "",
           "thaoLuoc": []
         }
       ]
@@ -1792,7 +1797,6 @@
       "name": "Meta #2: Gia Cát-Từ Thứ-HNA (Cánh Cung · YangYi)",
       "category": "PVP",
       "formation": "Cánh Cung",
-      "troopsPerUnit": 10000,
       "units": [
         {
           "generalName": "Hoàng Nguyệt Anh",
@@ -1802,6 +1806,8 @@
             "Quan Sát Tinh Tường",
             "Đúc Giáp Hạ Khiên"
           ],
+          "gear": "",
+          "horse": "",
           "thaoLuoc": []
         },
         {
@@ -1812,6 +1818,8 @@
             "Cuồng Phong Nổi Lên",
             "Đánh Bất Ngờ"
           ],
+          "gear": "",
+          "horse": "",
           "thaoLuoc": []
         },
         {
@@ -1822,15 +1830,16 @@
             "Văn Trị Võ Công",
             "Bó Tay Bất Lực"
           ],
+          "gear": "",
+          "horse": "",
           "thaoLuoc": []
         }
       ]
     },
     {
-      "name": "Meta #3: Ngô Chu Du-Tôn Sách-Từ Thịnh (Cánh Nhạn)",
+      "name": "Meta #3: Ngô Chu Du-Tôn Sách-Từ Thịnh (Cánh Nhạn · TuFeng)",
       "category": "PVP",
       "formation": "Cánh Nhạn",
-      "troopsPerUnit": 10000,
       "units": [
         {
           "generalName": "Từ Thịnh",
@@ -1840,6 +1849,8 @@
             "Đúc Giáp Hạ Khiên",
             "Né Tránh Nhuệ Khí"
           ],
+          "gear": "",
+          "horse": "",
           "thaoLuoc": [
             "Nghi Thành"
           ]
@@ -1852,6 +1863,8 @@
             "Tập Kích Thần Tốc",
             "Lâm Nguy Dũng Mãnh"
           ],
+          "gear": "",
+          "horse": "",
           "thaoLuoc": [
             "Vô Cụ"
           ]
@@ -1864,15 +1877,16 @@
             "Sét Đánh Trên Đầu",
             "Kế Hay Liên Tiếp"
           ],
+          "gear": "",
+          "horse": "",
           "thaoLuoc": []
         }
       ]
     },
     {
-      "name": "Meta #4: Thục Hoàng Trung Khinh Trang (Cánh Cung)",
+      "name": "Meta #4: Thục Hoàng Trung Khinh Trang (Cánh Cung · 柯拉松)",
       "category": "PVP",
       "formation": "Cánh Cung",
-      "troopsPerUnit": 10000,
       "units": [
         {
           "generalName": "Lưu Bị",
@@ -1882,6 +1896,8 @@
             "Né Tránh Nhuệ Khí",
             "Chí Lớn Vượt Khó"
           ],
+          "gear": "",
+          "horse": "",
           "thaoLuoc": [
             "Nhân Nghĩa Luận",
             "Binh Giáo"
@@ -1891,11 +1907,12 @@
           "generalName": "Trương Phi",
           "pos": "back",
           "statFocus": "vo_cd",
-          "stars": 1,
           "tactics": [
             "Nước Dìm Bảy Quân",
             "Khinh Trang Chi Viện"
           ],
+          "gear": "",
+          "horse": "",
           "thaoLuoc": [
             "Tân Đình Hầu Đao Minh"
           ]
@@ -1908,6 +1925,8 @@
             "Không Thể Ngăn Chặn",
             "Binh Quý Thần Tốc"
           ],
+          "gear": "",
+          "horse": "",
           "thaoLuoc": []
         }
       ]
@@ -1916,7 +1935,6 @@
       "name": "Meta #5: Đào Viên Thế Chẻ Tre (Cánh Cung · KenTien)",
       "category": "PVP",
       "formation": "Cánh Cung",
-      "troopsPerUnit": 10000,
       "units": [
         {
           "generalName": "Lưu Bị",
@@ -1926,6 +1944,8 @@
             "Né Tránh Nhuệ Khí",
             "Gió Lành Trừ Bệnh"
           ],
+          "gear": "",
+          "horse": "",
           "thaoLuoc": [
             "Nhân Nghĩa Luận",
             "Binh Giáo"
@@ -1939,6 +1959,8 @@
             "Trảm Tướng Đoạt Cờ",
             "Nước Dìm Bảy Quân"
           ],
+          "gear": "",
+          "horse": "",
           "thaoLuoc": [
             "Ngạo Thượng"
           ]
@@ -1947,11 +1969,12 @@
           "generalName": "Trương Phi",
           "pos": "back",
           "statFocus": "vo_cd",
-          "stars": 1,
           "tactics": [
             "Uy Danh Hiển Hách",
             "Thế Chẻ Tre"
           ],
+          "gear": "",
+          "horse": "",
           "thaoLuoc": [
             "Tân Đình Hầu Đao Minh"
           ]
@@ -1962,7 +1985,6 @@
       "name": "Meta #6: Thục Vuông Tròn Hoàng Trung (Chuẩn)",
       "category": "PVP",
       "formation": "Vuông Tròn",
-      "troopsPerUnit": 10000,
       "units": [
         {
           "generalName": "Lưu Bị",
@@ -1972,6 +1994,8 @@
             "Mặc Giáp Cầm Binh",
             "Né Tránh Nhuệ Khí"
           ],
+          "gear": "",
+          "horse": "",
           "thaoLuoc": [
             "Nhân Nghĩa Luận"
           ]
@@ -1984,6 +2008,8 @@
             "Uy Danh Hiển Hách",
             "Trảm Tướng Đoạt Cờ"
           ],
+          "gear": "",
+          "horse": "",
           "thaoLuoc": [
             "Tân Đình Hầu Đao Minh"
           ]
@@ -1996,15 +2022,16 @@
             "Dáng Vẻ Dũng Mãnh",
             "Dũng Quán Tam Quân"
           ],
+          "gear": "",
+          "horse": "",
           "thaoLuoc": []
         }
       ]
     },
     {
-      "name": "Meta #7: Gia Cát Mũi Dùi-Viên Thiệu-Tuân Úc",
+      "name": "Meta #7: Gia Cát Mũi Dùi-Viên Thiệu-Tuân Úc (Mũi Dùi · TiêuDao)",
       "category": "PVP",
       "formation": "Mũi Dùi",
-      "troopsPerUnit": 10000,
       "units": [
         {
           "generalName": "Gia Cát Lượng",
@@ -2014,6 +2041,8 @@
             "Hiền Tài Phò Tá",
             "Không Thể Ngăn Chặn"
           ],
+          "gear": "",
+          "horse": "",
           "thaoLuoc": []
         },
         {
@@ -2022,19 +2051,22 @@
           "statFocus": "tri",
           "tactics": [
             "Đúc Giáp Hạ Khiên",
-            "Văn Trị Võ Công"
+            "Vạch Đường Chỉ Lối"
           ],
+          "gear": "",
+          "horse": "",
           "thaoLuoc": []
         },
         {
           "generalName": "Tuân Úc",
           "pos": "back",
           "statFocus": "tri",
-          "stars": 1,
           "tactics": [
             "Né Tránh Nhuệ Khí",
             "Thanh Nang Cấp Cứu"
           ],
+          "gear": "",
+          "horse": "",
           "thaoLuoc": []
         }
       ]
@@ -2240,5 +2272,5 @@
       "lesson": "Đào Viên spam Chủ Động AoE kích hoạt x27 Thuyền Cỏ Mượn Tên (20.1k ST). Cần né kèo này."
     }
   ],
-  "syncNote": "Đồng bộ từ PC (28/12/2026 02:40)"
+  "syncNote": "Đồng bộ từ PC (28/12/2026 02:41)"
 }
