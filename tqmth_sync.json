@@ -1,7 +1,7 @@
 {
   "version": 1,
   "account": "zDiệpMẫn",
-  "updatedAt": "2026-12-28T02:44:24+07:00",
+  "updatedAt": "2026-12-28T20:39:33+07:00",
   "generals": [
     {
       "name": "Từ Thịnh",
@@ -864,10 +864,10 @@
     {
       "name": "Bát Chiến",
       "rarity": "Địch",
-      "type": "Truy Kích",
+      "type": "Chủ Động",
       "category": "Binh Đao",
       "rate": "55%",
-      "effect": "[Địch] Truy kích gây 210% ST Binh Đao (Mã Siêu).",
+      "effect": "Gây 65%→130% ST Binh Đao lên toàn quân địch, kèm thêm Sợ Hãi, duy trì 2 hiệp.",
       "isOwned": false
     },
     {
@@ -885,16 +885,34 @@
       "type": "Chủ Động",
       "category": "Trị Liệu",
       "rate": "60%",
-      "effect": "[Địch] Giải 1 debuff + hồi 180% Trí cho 2 đồng đội.",
+      "effect": "Xua tan 1 trạng thái Debuff cho 2 người ngẫu nhiên quân ta, và hồi Binh Lực (TL Trị Liệu 90%→180%, theo Trí Lực).",
       "isOwned": false
     },
     {
       "name": "Không Thể Ngăn Chặn",
       "rarity": "Địch",
       "type": "Bị Động",
-      "category": "Binh Đao",
+      "category": "Hỗ Trợ",
       "rate": "100%",
-      "effect": "[Địch] Tăng mạnh ST gây ra (+16%) và Hội Tâm (+12%).",
+      "effect": "Tăng 8%→16% Phá Giáp và 17.5%→35% ST gây ra cho bản thân.",
+      "isOwned": false
+    },
+    {
+      "name": "Kỳ Môn Độn Giáp",
+      "rarity": "Địch",
+      "type": "Chủ Động",
+      "category": "Mưu Lược",
+      "rate": "40%",
+      "effect": "Chuẩn bị 1 hiệp, gây toàn địch 125%→250% ST Mưu Lược + 12.5%→25% Kinh Sợ (1h). Mỗi loại Trạng Thái Dị Thường trên mục tiêu tăng +25% ST và +8% Kinh Sợ (tối đa 5 lần).",
+      "isOwned": false
+    },
+    {
+      "name": "Phục Binh Tứ Bề",
+      "rarity": "Địch",
+      "type": "Chủ Động",
+      "category": "Binh Đao",
+      "rate": "50%",
+      "effect": "Gây 55%→110% ST Binh Đao lên ngẫu nhiên 1 địch, kích hoạt 4 lần, đồng thời có kèm 25% Hội Tâm.",
       "isOwned": false
     },
     {
@@ -930,7 +948,16 @@
       "type": "Chủ Động",
       "category": "Binh Đao",
       "rate": "50%",
-      "effect": "[Địch] +20% Hội Tâm 2h, gây 140% ST Binh Đao toàn địch.",
+      "effect": "Tăng 20% Hội Tâm cho bản thân (2 hiệp), sau đó gây 70%→140% ST Binh Đao lên toàn quân địch.",
+      "isOwned": false
+    },
+    {
+      "name": "Tập Kích Bất Ngờ",
+      "rarity": "Địch",
+      "type": "Truy Kích",
+      "category": "Binh Đao",
+      "rate": "40%",
+      "effect": "Sau Đánh Thường, gây 140%→280% ST Binh Đao lên mục tiêu + Hết Kế (1h). Nếu đã có Hết Kế thì 50% kèm thêm Kinh Sợ (1h).",
       "isOwned": false
     },
     {
@@ -940,6 +967,15 @@
       "category": "Mưu Lược",
       "rate": "50%",
       "effect": "[Địch] Gây 250% ST Mưu Lược 2 địch (Gia Cát Lượng).",
+      "isOwned": false
+    },
+    {
+      "name": "Đột Kích Ngàn Dặm",
+      "rarity": "Địch",
+      "type": "Truy Kích",
+      "category": "Binh Đao",
+      "rate": "40%",
+      "effect": "Sau Đánh Thường, gây 140%→280% ST Binh Đao lên địch có Chủ Động thấp nhất (chịu ảnh hưởng thêm chênh lệch CĐ). Nếu là Hàng Sau, gây thêm 50%→100% ST Binh Đao.",
       "isOwned": false
     }
   ],
@@ -2260,5 +2296,5 @@
       "lesson": "Đào Viên spam Chủ Động AoE kích hoạt x27 Thuyền Cỏ Mượn Tên (20.1k ST). Cần né kèo này."
     }
   ],
-  "syncNote": "Đồng bộ từ PC (28/12/2026 02:44)"
+  "syncNote": "Cap nhat 8 chien phap dich da xac nhan VN tu tu_dien_dich.md"
 }
