@@ -1,7 +1,7 @@
 {
   "version": 1,
   "account": "zDiệpMẫn",
-  "updatedAt": "2026-12-28T23:00:58+07:00",
+  "updatedAt": "2026-12-28T23:06:20+07:00",
   "generals": [
     {
       "name": "Lã Mông",
@@ -1041,6 +1041,15 @@
       "isOwned": true
     },
     {
+      "name": "Phá Đội Hình Địch",
+      "rarity": "Tím",
+      "type": "Truy Kích",
+      "category": "Binh Đao",
+      "rate": "35%",
+      "effect": "Sau Đánh Thường, gây 110%→220% ST Binh Đao lên mục tiêu tấn công, đồng thời kèm thêm Hỗn Loạn trong 1 hiệp.",
+      "isOwned": true
+    },
+    {
       "name": "Thu Quân Nghỉ Ngơi",
       "rarity": "Tím",
       "type": "Bị Động",
@@ -1272,15 +1281,6 @@
       "category": "Hỗ Trợ",
       "rate": "100%",
       "effect": "Từ hiệp 3 trở đi, mỗi hiệp 2 Đồng Đội có 40%→80% khiến lần ST kế chắc chắn kích hoạt Hội Tâm hoặc Kỳ Mưu, đồng thời ST Hội Tâm hoặc Kỳ Mưu lần đó tăng 20%→40%.",
-      "isOwned": false
-    },
-    {
-      "name": "Phá Đội Hình Địch",
-      "rarity": "Địch",
-      "type": "Truy Kích",
-      "category": "Binh Đao",
-      "rate": "35%",
-      "effect": "Sau Đánh Thường, gây 110%→220% ST Binh Đao lên mục tiêu tấn công, đồng thời kèm thêm Hỗn Loạn trong 1 hiệp.",
       "isOwned": false
     },
     {
@@ -2178,7 +2178,7 @@
           "statFocus": "vo",
           "tactics": [
             "Bắn Kích Viên Môn",
-            "Cường Tập"
+            "Phá Đội Hình Địch"
           ],
           "gear": "Kính Hộ Tâm",
           "horse": "Chiếu Dạ Ngọc Sư Tử #2",
@@ -2755,5 +2755,5 @@
       "lesson": "Đào Viên spam Chủ Động AoE kích hoạt x27 Thuyền Cỏ Mượn Tên (20.1k ST). Cần né kèo này."
     }
   ],
-  "syncNote": "Cập nhật máy mô phỏng v3.0 chuẩn hóa + dữ liệu Lv50 & meta mới nhất"
+  "syncNote": "Đồng bộ đội hình mới từ PC"
 }
