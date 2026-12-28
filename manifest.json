@@ -1,6 +1,6 @@
 {
     "schema_version":  1,
-    "updated_at":  "2026-12-27T19:31:19Z",
+    "updated_at":  "2026-12-28T12:18:24Z",
     "apps":  {
                  "doctruyen":  {
                                    "app_name":  "Đọc Truyện",
@@ -79,25 +79,25 @@
                                 },
                  "tqmth_helper":  {
                                       "app_name":  "Trợ Lý TQMĐTH",
-                                      "latest_version":  "1.2.0",
-                                      "build_number":  5,
+                                      "latest_version":  "1.2.1",
+                                      "build_number":  6,
                                       "min_build_number":  1,
-                                      "changelog":  "- Them tinh nang Dong bo du lieu tu PC (1 cham) trong tab Cai dat",
-                                      "published_at":  "2026-12-27T19:31:19Z",
+                                      "changelog":  "- Sua loi quet anh chien phap chi lay ten: bat buoc Gemini doc nguyen van hieu ung Lv10 + hien khung kiem tra \u0026 sua noi dung truoc khi luu",
+                                      "published_at":  "2026-12-28T12:18:24Z",
                                       "android":  {
-                                                      "url":  "https://github.com/dungdt95/ai_project_releases/releases/download/tqmth_helper-v1.2.0-b5/TroLyTQMTH_1.2.0_arm64-v8a.apk",
-                                                      "sha256":  "87f6d1c09e3a7152e00a58f17ef73cb4bbea6b3bb0ba891f03da95c0794ccdb7",
-                                                      "size_bytes":  19792683,
+                                                      "url":  "https://github.com/dungdt95/ai_project_releases/releases/download/tqmth_helper-v1.2.1-b6/TroLyTQMTH_1.2.1_arm64-v8a.apk",
+                                                      "sha256":  "736a1874daaabcd753642ed96466cf8c042acd3ba0b27f82a9b79bb0d7b2cb62",
+                                                      "size_bytes":  19858375,
                                                       "abis":  {
                                                                    "arm64-v8a":  {
-                                                                                     "url":  "https://github.com/dungdt95/ai_project_releases/releases/download/tqmth_helper-v1.2.0-b5/TroLyTQMTH_1.2.0_arm64-v8a.apk",
-                                                                                     "sha256":  "87f6d1c09e3a7152e00a58f17ef73cb4bbea6b3bb0ba891f03da95c0794ccdb7",
-                                                                                     "size_bytes":  19792683
+                                                                                     "url":  "https://github.com/dungdt95/ai_project_releases/releases/download/tqmth_helper-v1.2.1-b6/TroLyTQMTH_1.2.1_arm64-v8a.apk",
+                                                                                     "sha256":  "736a1874daaabcd753642ed96466cf8c042acd3ba0b27f82a9b79bb0d7b2cb62",
+                                                                                     "size_bytes":  19858375
                                                                                  },
                                                                    "armeabi-v7a":  {
-                                                                                       "url":  "https://github.com/dungdt95/ai_project_releases/releases/download/tqmth_helper-v1.2.0-b5/TroLyTQMTH_1.2.0_armeabi-v7a.apk",
-                                                                                       "sha256":  "b0ca5803577cd9a980fbccd1dc71b28efed2059f2e35d5352654e5ee128350e3",
-                                                                                       "size_bytes":  17326727
+                                                                                       "url":  "https://github.com/dungdt95/ai_project_releases/releases/download/tqmth_helper-v1.2.1-b6/TroLyTQMTH_1.2.1_armeabi-v7a.apk",
+                                                                                       "sha256":  "ef07a743158eef79e59ff7a5d749eef83b1fae54bee2ce43966899901c51fbe7",
+                                                                                       "size_bytes":  17359655
                                                                                    }
                                                                }
                                                   }
