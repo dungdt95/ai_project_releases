@@ -1,14 +1,14 @@
 {
   "version": 1,
   "account": "zDiệpMẫn",
-  "updatedAt": "2026-12-28T22:10:28+07:00",
+  "updatedAt": "2026-12-28T23:00:58+07:00",
   "generals": [
     {
       "name": "Lã Mông",
       "faction": "Ngô",
       "troopType": "Thương",
       "gender": "M",
-      "level": 47,
+      "level": 50,
       "stars": 0,
       "role": "Mưu Lược / Sau",
       "statFocus": "tri",
@@ -34,7 +34,7 @@
       "faction": "Ngô",
       "troopType": "Cung",
       "gender": "M",
-      "level": 47,
+      "level": 50,
       "stars": 1,
       "role": "Binh Đao / Sau",
       "statFocus": "vo",
@@ -47,7 +47,7 @@
       "faction": "Ngô",
       "troopType": "Thuẫn",
       "gender": "M",
-      "level": 47,
+      "level": 50,
       "stars": 0,
       "role": "Binh Đao / Trước",
       "statFocus": "thong",
@@ -112,7 +112,7 @@
       "faction": "Ngụy",
       "troopType": "Kỵ",
       "gender": "M",
-      "level": 45,
+      "level": 50,
       "stars": 0,
       "role": "Binh Đao / Sau",
       "statFocus": "cd",
@@ -151,7 +151,7 @@
       "faction": "Ngụy",
       "troopType": "Thương",
       "gender": "M",
-      "level": 45,
+      "level": 50,
       "stars": 0,
       "role": "Phòng Thủ / Phản Kích",
       "statFocus": "vo_thong",
@@ -164,7 +164,7 @@
       "faction": "Ngụy",
       "troopType": "Thương",
       "gender": "M",
-      "level": 45,
+      "level": 50,
       "stars": 0,
       "role": "Trị Liệu / Linh Hoạt",
       "statFocus": "tri",
@@ -1968,7 +1968,7 @@
     },
     {
       "slotIndex": 2,
-      "name": "Đội 2 — Ngô Đồng Thủ Phản Công",
+      "name": "Đội 2 — Ngô Song Sát Cạn Lương",
       "roleMode": "PVP",
       "formation": "Cánh Cung",
       "isLocked": false,
@@ -1990,19 +1990,19 @@
           ]
         },
         {
-          "generalName": "Đại Kiều",
+          "generalName": "Lã Mông",
           "pos": "back",
           "statFocus": "tri",
           "tactics": [
-            "Thanh Nang Cấp Cứu",
+            "Hiền Tài Phò Tá",
             "Cuồng Phong Nổi Lên"
           ],
           "gear": "Bạch Y Thương Cổ",
-          "horse": "Ô Tôn #1",
+          "horse": "Khoái Hằng #1",
           "thaoLuoc": [
-            "Tương Tư Văn Phú",
-            "Viện Đạo",
-            "Động Viên"
+            "Khuyến Học",
+            "Quỷ Mưu",
+            "Thời Lợi"
           ]
         },
         {
@@ -2139,7 +2139,7 @@
     },
     {
       "slotIndex": 5,
-      "name": "Đội 5 — Ngô Song Sát Mượn Gió",
+      "name": "Đội 5 — Ngô Hỏa Công Hỗ Trợ",
       "roleMode": "NPC",
       "formation": "Cánh Cung",
       "isLocked": false,
@@ -2161,20 +2161,16 @@
           ]
         },
         {
-          "generalName": "Lã Mông",
+          "generalName": "Đại Kiều",
           "pos": "back",
           "statFocus": "tri",
           "tactics": [
-            "Mượn Gió Bẻ Măng",
-            "Hiền Tài Phò Tá"
+            "Thanh Nang Cấp Cứu",
+            "Mượn Gió Bẻ Măng"
           ],
           "gear": "Quạt Khổng Tước",
-          "horse": "Khoái Hằng #1",
-          "thaoLuoc": [
-            "Khuyến Học",
-            "Quỷ Mưu",
-            "Thời Lợi"
-          ]
+          "horse": "Ô Tôn #1",
+          "thaoLuoc": []
         },
         {
           "generalName": "Thái Sử Từ",
@@ -2428,45 +2424,41 @@
       ]
     },
     {
-      "name": "Meta #6: Thục Vuông Tròn Hoàng Trung (Chuẩn)",
+      "name": "Meta #6: Tam Nữ (Chân Lạc-Điêu Thuyền-Tôn Thượng Hương · Vuông Tròn)",
       "category": "PVP",
       "formation": "Vuông Tròn",
       "units": [
         {
-          "generalName": "Lưu Bị",
+          "generalName": "Chân Lạc",
           "pos": "front",
           "statFocus": "tri",
           "tactics": [
-            "Mặc Giáp Cầm Binh",
-            "Né Tránh Nhuệ Khí"
+            "Quan Sát Tinh Tường",
+            "Chí Lớn Vượt Khó"
           ],
           "gear": "",
           "horse": "",
-          "thaoLuoc": [
-            "Nhân Nghĩa Luận"
-          ]
+          "thaoLuoc": []
         },
         {
-          "generalName": "Trương Phi",
+          "generalName": "Điêu Thuyền",
           "pos": "front",
-          "statFocus": "vo",
+          "statFocus": "tri",
           "tactics": [
-            "Uy Danh Hiển Hách",
-            "Trảm Tướng Đoạt Cờ"
+            "Đúc Giáp Hạ Khiên",
+            "Bóc Lột Tàn Nhẫn"
           ],
           "gear": "",
           "horse": "",
-          "thaoLuoc": [
-            "Tân Đình Hầu Đao Minh"
-          ]
+          "thaoLuoc": []
         },
         {
-          "generalName": "Hoàng Trung",
+          "generalName": "Tôn Thượng Hương",
           "pos": "back",
           "statFocus": "vo",
           "tactics": [
-            "Dáng Vẻ Dũng Mãnh",
-            "Dũng Quán Tam Quân"
+            "Binh Quý Thần Tốc",
+            "Đột Kích Ngàn Dặm"
           ],
           "gear": "",
           "horse": "",
@@ -2510,6 +2502,51 @@
           "tactics": [
             "Né Tránh Nhuệ Khí",
             "Thanh Nang Cấp Cứu"
+          ],
+          "gear": "",
+          "horse": "",
+          "thaoLuoc": []
+        }
+      ]
+    },
+    {
+      "name": "Meta #8: Ngô Nhị Kiều Chu Du (Đại Kiều bậc 2-Chu Du-Tiểu Kiều · Cánh Cung)",
+      "category": "PVP",
+      "formation": "Cánh Cung",
+      "units": [
+        {
+          "generalName": "Đại Kiều",
+          "pos": "front",
+          "statFocus": "tri",
+          "tactics": [
+            "Né Tránh Nhuệ Khí",
+            "Chặn Đường Lương Địch"
+          ],
+          "gear": "",
+          "horse": "",
+          "thaoLuoc": [
+            "Tương Tư Văn Phú"
+          ]
+        },
+        {
+          "generalName": "Chu Du",
+          "pos": "back",
+          "statFocus": "tri",
+          "tactics": [
+            "Đánh Bất Ngờ",
+            "Cuồng Phong Nổi Lên"
+          ],
+          "gear": "",
+          "horse": "",
+          "thaoLuoc": []
+        },
+        {
+          "generalName": "Tiểu Kiều",
+          "pos": "back",
+          "statFocus": "tri",
+          "tactics": [
+            "Hỏa Vũ",
+            "Gió Lành Trừ Bệnh"
           ],
           "gear": "",
           "horse": "",
@@ -2718,5 +2755,5 @@
       "lesson": "Đào Viên spam Chủ Động AoE kích hoạt x27 Thuyền Cỏ Mượn Tên (20.1k ST). Cần né kèo này."
     }
   ],
-  "syncNote": "Hoan tat 100% Do Giam S1 VN: 54/54 Tuong Cam + 77/77 Chien phap"
+  "syncNote": "Cập nhật máy mô phỏng v3.0 chuẩn hóa + dữ liệu Lv50 & meta mới nhất"
 }
