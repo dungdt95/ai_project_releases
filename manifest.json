@@ -1,6 +1,6 @@
 {
     "schema_version":  1,
-    "updated_at":  "2026-12-28T15:14:50Z",
+    "updated_at":  "2026-12-28T16:03:57Z",
     "apps":  {
                  "doctruyen":  {
                                    "app_name":  "Đọc Truyện",
@@ -79,25 +79,25 @@
                                 },
                  "tqmth_helper":  {
                                       "app_name":  "Trợ Lý TQMĐTH",
-                                      "latest_version":  "1.3.0",
-                                      "build_number":  7,
+                                      "latest_version":  "1.4.0",
+                                      "build_number":  8,
                                       "min_build_number":  1,
-                                      "changelog":  "- Ho tro day du 54/54 Tuong Cam S1 chuan ban VN trong Engine Mo Phong (cap nhat chi so Lv50 + chien phap goc Hoang Cai, Ton Quyen, Trieu Van, Quach Gia, Truong Giac, Dong Trac, Cam Ninh, Hua Chu, Ha Hau Don, Chan Lac, Tao Nhan, Bang Duc, Truong Bao, Truong Cap, Tieu Kieu, Trinh Duc, Quan Binh, Trinh Pho, Chu Thuong, Hoa Hung)",
-                                      "published_at":  "2026-12-28T15:14:50Z",
+                                      "changelog":  "Nang cap may mo phong v3.0 chuan hoa 1-1 theo PC (cong thuc sat thuong moi, Thuyen Co Muon Ten, DoT, 18+ chien phap dich VN) va dong bo du lieu tuong Lv50 \u0026 Meta moi nhat.",
+                                      "published_at":  "2026-12-28T16:03:57Z",
                                       "android":  {
-                                                      "url":  "https://github.com/dungdt95/ai_project_releases/releases/download/tqmth_helper-v1.3.0-b7/TroLyTQMTH_1.3.0_arm64-v8a.apk",
-                                                      "sha256":  "b78ec0dd4df4b2e8c55964a9721be72101f5c140e46f8e697ee8eeb3717bced7",
-                                                      "size_bytes":  19858375,
+                                                      "url":  "https://github.com/dungdt95/ai_project_releases/releases/download/tqmth_helper-v1.4.0-b8/TroLyTQMTH_1.4.0_arm64-v8a.apk",
+                                                      "sha256":  "2a5601cdb4da4ca53437881e28a48c5c63600ba8ad6b5d7f04b22d4813cbb23d",
+                                                      "size_bytes":  19858379,
                                                       "abis":  {
                                                                    "arm64-v8a":  {
-                                                                                     "url":  "https://github.com/dungdt95/ai_project_releases/releases/download/tqmth_helper-v1.3.0-b7/TroLyTQMTH_1.3.0_arm64-v8a.apk",
-                                                                                     "sha256":  "b78ec0dd4df4b2e8c55964a9721be72101f5c140e46f8e697ee8eeb3717bced7",
-                                                                                     "size_bytes":  19858375
+                                                                                     "url":  "https://github.com/dungdt95/ai_project_releases/releases/download/tqmth_helper-v1.4.0-b8/TroLyTQMTH_1.4.0_arm64-v8a.apk",
+                                                                                     "sha256":  "2a5601cdb4da4ca53437881e28a48c5c63600ba8ad6b5d7f04b22d4813cbb23d",
+                                                                                     "size_bytes":  19858379
                                                                                  },
                                                                    "armeabi-v7a":  {
-                                                                                       "url":  "https://github.com/dungdt95/ai_project_releases/releases/download/tqmth_helper-v1.3.0-b7/TroLyTQMTH_1.3.0_armeabi-v7a.apk",
-                                                                                       "sha256":  "5f3fa3251f0a1671b49ad5dd5c38d345fad94a9f81085b34c9c0fb1dd633b99d",
-                                                                                       "size_bytes":  17376039
+                                                                                       "url":  "https://github.com/dungdt95/ai_project_releases/releases/download/tqmth_helper-v1.4.0-b8/TroLyTQMTH_1.4.0_armeabi-v7a.apk",
+                                                                                       "sha256":  "e0ca88dc1066534b8b70a03d79b53aeaeffe252df64b8d71101003eeee417553",
+                                                                                       "size_bytes":  17425191
                                                                                    }
                                                                }
                                                   }
