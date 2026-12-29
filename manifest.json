@@ -1,6 +1,6 @@
 {
     "schema_version":  1,
-    "updated_at":  "2026-12-28T16:03:57Z",
+    "updated_at":  "2026-12-29T16:34:46Z",
     "apps":  {
                  "doctruyen":  {
                                    "app_name":  "Đọc Truyện",
@@ -98,6 +98,31 @@
                                                                                        "url":  "https://github.com/dungdt95/ai_project_releases/releases/download/tqmth_helper-v1.4.0-b8/TroLyTQMTH_1.4.0_armeabi-v7a.apk",
                                                                                        "sha256":  "e0ca88dc1066534b8b70a03d79b53aeaeffe252df64b8d71101003eeee417553",
                                                                                        "size_bytes":  17425191
+                                                                                   }
+                                                               }
+                                                  }
+                                  },
+                 "music_player":  {
+                                      "app_name":  "Music Player",
+                                      "latest_version":  "1.2.0",
+                                      "build_number":  3,
+                                      "min_build_number":  1,
+                                      "changelog":  "Đồng bộ nhạc 2 chiều PC \u003c-\u003e Mobile qua mạng Wi-Fi/LAN và hỗ trợ cập nhật tự động",
+                                      "published_at":  "2026-12-29T16:34:46Z",
+                                      "android":  {
+                                                      "url":  "https://github.com/dungdt95/ai_project_releases/releases/download/music_player-v1.2.0-b3/MusicPlayer_1.2.0_arm64-v8a.apk",
+                                                      "sha256":  "92331ef32825c46ba8d94a24e6e75fc9c2b6dbdd6fed6dcd69aae07154190193",
+                                                      "size_bytes":  65552472,
+                                                      "abis":  {
+                                                                   "arm64-v8a":  {
+                                                                                     "url":  "https://github.com/dungdt95/ai_project_releases/releases/download/music_player-v1.2.0-b3/MusicPlayer_1.2.0_arm64-v8a.apk",
+                                                                                     "sha256":  "92331ef32825c46ba8d94a24e6e75fc9c2b6dbdd6fed6dcd69aae07154190193",
+                                                                                     "size_bytes":  65552472
+                                                                                 },
+                                                                   "armeabi-v7a":  {
+                                                                                       "url":  "https://github.com/dungdt95/ai_project_releases/releases/download/music_player-v1.2.0-b3/MusicPlayer_1.2.0_armeabi-v7a.apk",
+                                                                                       "sha256":  "7332193990dbd43ab34f45c9f08fb7cc41706177f785db10458497809fb16d51",
+                                                                                       "size_bytes":  58578858
                                                                                    }
                                                                }
                                                   }
